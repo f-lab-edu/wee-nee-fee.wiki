@@ -1,0 +1,2 @@
+
+현재 [칸반](https://www.figma.com/file/QNTCeMdbhSKJRb2vna7UdH/%EC%A3%BC%EA%B0%84-%EC%BD%94%EB%94%A9---%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%8A%A4%ED%86%A0%EB%B0%8D?node-id=0%3A1&t=Lf52hI2RCLVYvt2c-1) 보드를 이용해 작업하고 있습니다.
