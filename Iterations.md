@@ -15,9 +15,9 @@
 
 ### 요구사항
 
-- 관리자는 문제를 생성할 수 있다.
-- 사용자는 자바로 작성한 문제를 테스트할 수 있다.
-- 사용자는 파이썬으로 작성한 문제를 테스트할 수 있다.
+- 관리자에게 문제 정보를 입력 받아 문제를 생성한다. - [Issue #5](https://github.com/f-lab-edu/wee-nee-fee/issues/5)
+- 사용자에게 코드를 입력받아 테스트한다. - [Issue #6](https://github.com/f-lab-edu/wee-nee-fee/issues/6)
+- 사용자의 코드를 실행한다. - [Issue #7](https://github.com/f-lab-edu/wee-nee-fee/issues/7)
 
 ### 프로그래밍 요구사항
 
